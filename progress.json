@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:07:02.213Z",
+  "generated_at": "2026-12-07T07:17:27.498Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -258,6 +258,19 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-07T07:07:01.565Z",
       "last_pushed_at": "2026-12-07T07:07:01.565Z"
+    },
+    "intuition:how-much-stretch": {
+      "kind": "intuition",
+      "id": "how-much-stretch",
+      "title": "How much does it stretch?",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/how-much-stretch",
+      "path": "intuition/how-much-stretch-how-much-does-it-stretch",
+      "first_solved_at": "2026-12-07T07:17:26.788Z",
+      "last_pushed_at": "2026-12-07T07:17:26.788Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
